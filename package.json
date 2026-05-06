@@ -1,0 +1,19 @@
+{
+  "name": "signalsbrain",
+  "version": "1.0.0",
+  "description": "Signalsbrain application",
+  "main": "brain-bridge.js",
+  "scripts": {
+    "start": "node brain-bridge.js",
+    "dev": "node brain-bridge.js"
+  },
+  "keywords": ["signals", "brain"],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

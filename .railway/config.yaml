@@ -1,0 +1,10 @@
+# Railway configuration for Signalsbrain
+# See https://docs.railway.app for more information
+
+variables:
+  PORT: 8000
+
+build:
+  - npm install
+
+start: npm start
